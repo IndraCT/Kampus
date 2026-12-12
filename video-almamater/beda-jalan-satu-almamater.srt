@@ -1,36 +1,51 @@
 1
-00:00:04,500 --> 00:00:07,600
+00:00:04,300 --> 00:00:07,400
 Kita semua datang dari jalan yang berbeda.
 
 2
-00:00:08,300 --> 00:00:11,600
+00:00:08,000 --> 00:00:11,300
 Ada yang mengejar mimpi, baris demi baris.
 
 3
-00:00:12,200 --> 00:00:15,600
+00:00:11,900 --> 00:00:15,300
 Ada yang berjuang sepulang kerja, demi hari esok.
 
 4
-00:00:16,100 --> 00:00:19,600
+00:00:15,800 --> 00:00:19,500
 Ada yang bersiap melangkah hingga ke luar negeri.
 
 5
-00:00:20,300 --> 00:00:23,700
-Namun, kita semua butuh satu rumah untuk tumbuh.
+00:00:20,200 --> 00:00:23,700
+Ada yang sekadar ingin menikmati setiap prosesnya.
 
 6
-00:00:24,300 --> 00:00:25,800
-Untuk belajar.
+00:00:24,400 --> 00:00:27,900
+Namun, kita semua butuh satu rumah untuk tumbuh.
 
 7
-00:00:25,900 --> 00:00:27,500
-Untuk bertumbuh.
+00:00:28,500 --> 00:00:30,000
+Untuk belajar.
 
 8
-00:00:28,100 --> 00:00:31,200
-Untuk kembali melangkah, bersama.
+00:00:30,100 --> 00:00:31,700
+Untuk bertumbuh.
 
 9
-00:00:32,000 --> 00:00:34,400
-Beda Jalan, Satu Almamater.
+00:00:32,500 --> 00:00:35,900
+Untuk diri sendiri.
 
+10
+00:00:36,600 --> 00:00:40,100
+Untuk keluarga yang menunggu di rumah.
+
+11
+00:00:40,800 --> 00:00:44,100
+Untuk kembali melangkah, bersama.
+
+12
+00:00:44,900 --> 00:00:48,300
+Hingga hari itu tiba.
+
+13
+00:00:49,100 --> 00:00:51,700
+Beda Jalan, Satu Almamater.
